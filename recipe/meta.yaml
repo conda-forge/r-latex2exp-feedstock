@@ -3,7 +3,7 @@
 
 package:
   name: r-latex2exp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8dd641f263989515d0c327550934e4954dc582230ca2bb9f280b6b28a46510a5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
